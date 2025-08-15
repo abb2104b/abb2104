@@ -1,0 +1,53 @@
+.section {
+   
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    background-color: brown;
+    
+}
+
+h1 {
+    text-align: center;
+}
+
+
+body {
+    background-color: red;
+    color: white;
+}
+
+button {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: green;
+    background-color: aqua;
+    width: 150px;
+    height: 100px;
+    cursor: pointer;
+    border: 10px solid green;
+    border-radius: 15px;
+}
+
+
+
+button:hover {
+    background-color: black;
+    color: white;
+    
+}
+
+
+img {
+    width: 500px;
+    height: 500px;
+}
+
+.ota {
+    background-image: url("https://imag.malavida.com/mvimgbig/download-fs/minecraft-11294-1.jpg");
+    background-repeat: no-repeat;
+    
+   
+}
